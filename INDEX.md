@@ -1,6 +1,6 @@
 # Index — Razorpay
 Source: https://razorpay.com/docs/llms.txt
-Pages: 5055
+Pages: 5110
 
 | Path | First heading |
 |---|---|
@@ -41,6 +41,19 @@ Pages: 5055
 | [docs/api/orders/fetch-all.md](https://razorpay.com/docs/api/orders/fetch-all.md) | Fetch All Orders |
 | [docs/api/orders/fetch-payments.md](https://razorpay.com/docs/api/orders/fetch-payments.md) | Fetch Payments for an Order |
 | [docs/api/orders/fetch-with-id.md](https://razorpay.com/docs/api/orders/fetch-with-id.md) | Fetch an Order With ID |
+| [docs/api/orders/reviews/create-update-request.md](https://razorpay.com/docs/api/orders/reviews/create-update-request.md) | Create an Update Request |
+| [docs/api/orders/reviews/create.md](https://razorpay.com/docs/api/orders/reviews/create.md) | Create a Review Request |
+| [docs/api/orders/reviews/fetch-all-reviews.md](https://razorpay.com/docs/api/orders/reviews/fetch-all-reviews.md) | Fetch All Reviews |
+| [docs/api/orders/reviews/fetch-all.md](https://razorpay.com/docs/api/orders/reviews/fetch-all.md) | Fetch All Review Requests |
+| [docs/api/orders/reviews/fetch-review.md](https://razorpay.com/docs/api/orders/reviews/fetch-review.md) | Fetch a Review |
+| [docs/api/orders/reviews/fetch-update-request.md](https://razorpay.com/docs/api/orders/reviews/fetch-update-request.md) | Fetch an Update Request |
+| [docs/api/orders/reviews/fetch-with-id.md](https://razorpay.com/docs/api/orders/reviews/fetch-with-id.md) | Fetch a Review Request |
+| [docs/api/orders/reviews/moderate-review.md](https://razorpay.com/docs/api/orders/reviews/moderate-review.md) | Moderate a Review |
+| [docs/api/orders/reviews/review-entity.md](https://razorpay.com/docs/api/orders/reviews/review-entity.md) | Review Entity |
+| [docs/api/orders/reviews/review-request-entity.md](https://razorpay.com/docs/api/orders/reviews/review-request-entity.md) | Review Request Entity |
+| [docs/api/orders/reviews/update-request-entity.md](https://razorpay.com/docs/api/orders/reviews/update-request-entity.md) | Update Request Entity |
+| [docs/api/orders/reviews/update.md](https://razorpay.com/docs/api/orders/reviews/update.md) | Update a Review Request |
+| [docs/api/orders/reviews.md](https://razorpay.com/docs/api/orders/reviews.md) | Reviews |
 | [docs/api/orders/update.md](https://razorpay.com/docs/api/orders/update.md) | Update an Order |
 | [docs/api/orders.md](https://razorpay.com/docs/api/orders.md) | Orders |
 | [docs/api/partners/account-onboarding/create.md](https://razorpay.com/docs/api/partners/account-onboarding/create.md) | Create an Account |
@@ -3124,6 +3137,22 @@ Pages: 5055
 | [docs/my/webhooks/subscriptions.md](https://razorpay.com/docs/my/webhooks/subscriptions.md) | Subscriptions Webhook Events |
 | [docs/my/webhooks/validate-test.md](https://razorpay.com/docs/my/webhooks/validate-test.md) | Validate and Test Webhooks |
 | [docs/my/webhooks.md](https://razorpay.com/docs/my/webhooks.md) | About Webhooks |
+| [docs/partners/aggregators/onboarding-api/test-integration/actions.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/actions.md) | Action Tests |
+| [docs/partners/aggregators/onboarding-api/test-integration/create-account.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/create-account.md) | Create Account Tests |
+| [docs/partners/aggregators/onboarding-api/test-integration/documents.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/documents.md) | Document Tests |
+| [docs/partners/aggregators/onboarding-api/test-integration/error-index.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/error-index.md) | Error Index |
+| [docs/partners/aggregators/onboarding-api/test-integration/fetch-account.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/fetch-account.md) | Fetch Account Tests |
+| [docs/partners/aggregators/onboarding-api/test-integration/individual.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/individual.md) | Individual Tests |
+| [docs/partners/aggregators/onboarding-api/test-integration/needs-clarification.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/needs-clarification.md) | Needs Clarification Tests |
+| [docs/partners/aggregators/onboarding-api/test-integration/other-business-types.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/other-business-types.md) | Other Business Type Tests |
+| [docs/partners/aggregators/onboarding-api/test-integration/private-limited.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/private-limited.md) | Private Limited Tests |
+| [docs/partners/aggregators/onboarding-api/test-integration/proprietorship.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/proprietorship.md) | Proprietorship Tests |
+| [docs/partners/aggregators/onboarding-api/test-integration/public-limited.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/public-limited.md) | Public Limited Tests |
+| [docs/partners/aggregators/onboarding-api/test-integration/terms-and-submission.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/terms-and-submission.md) | Terms and Submission Tests |
+| [docs/partners/aggregators/onboarding-api/test-integration/test-values.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/test-values.md) | Test Values |
+| [docs/partners/aggregators/onboarding-api/test-integration/update-account.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/update-account.md) | Update Account Tests |
+| [docs/partners/aggregators/onboarding-api/test-integration/webhooks.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration/webhooks.md) | Webhook Tests |
+| [docs/partners/aggregators/onboarding-api/test-integration.md](https://razorpay.com/docs/partners/aggregators/onboarding-api/test-integration.md) | Test Your Integration |
 | [docs/partners/apis.md](https://razorpay.com/docs/partners/apis.md) | About Partners APIs |
 | [docs/partners/become-a-partner.md](https://razorpay.com/docs/partners/become-a-partner.md) | Become a Razorpay Partner |
 | [docs/partners/changelog.md](https://razorpay.com/docs/partners/changelog.md) | Partners Changelog |
@@ -3202,6 +3231,7 @@ Pages: 5055
 | [docs/payments/dashboard/analytics-suite/overview.md](https://razorpay.com/docs/payments/dashboard/analytics-suite/overview.md) | Overview |
 | [docs/payments/dashboard/analytics-suite/refund-analytics.md](https://razorpay.com/docs/payments/dashboard/analytics-suite/refund-analytics.md) | Refund Analytics |
 | [docs/payments/dashboard/faqs.md](https://razorpay.com/docs/payments/dashboard/faqs.md) | Frequently Asked Questions (FAQs) |
+| [docs/payments/dashboard/meta-ads.md](https://razorpay.com/docs/payments/dashboard/meta-ads.md) | Meta Ads on Razorpay Dashboard |
 | [docs/payments/dashboard/razorpay-home.md](https://razorpay.com/docs/payments/dashboard/razorpay-home.md) | Razorpay Home |
 | [docs/payments/dashboard/re-kyc.md](https://razorpay.com/docs/payments/dashboard/re-kyc.md) | Re-KYC |
 | [docs/payments/dashboard/reports/custom-reports/create-custom-reports.md](https://razorpay.com/docs/payments/dashboard/reports/custom-reports/create-custom-reports.md) | Create Custom Reports |
@@ -3627,9 +3657,13 @@ Pages: 5055
 | [docs/payments/payment-methods/emi/no-cost-emi/bajaj-finserv.md](https://razorpay.com/docs/payments/payment-methods/emi/no-cost-emi/bajaj-finserv.md) | Bajaj Finserv No Cost EMIs |
 | [docs/payments/payment-methods/emi/no-cost-emi.md](https://razorpay.com/docs/payments/payment-methods/emi/no-cost-emi.md) | About No Cost EMI |
 | [docs/payments/payment-methods/emi.md](https://razorpay.com/docs/payments/payment-methods/emi.md) | About EMI |
+| [docs/payments/payment-methods/fpx.md](https://razorpay.com/docs/payments/payment-methods/fpx.md) | FPX |
+| [docs/payments/payment-methods/instalments/credit-card-instalments.md](https://razorpay.com/docs/payments/payment-methods/instalments/credit-card-instalments.md) | About Credit Card Instalments |
+| [docs/payments/payment-methods/instalments.md](https://razorpay.com/docs/payments/payment-methods/instalments.md) | About Instalments |
 | [docs/payments/payment-methods/moto/batch.md](https://razorpay.com/docs/payments/payment-methods/moto/batch.md) | MOTO Batch Card Payments |
 | [docs/payments/payment-methods/moto.md](https://razorpay.com/docs/payments/payment-methods/moto.md) | About MOTO Payments |
 | [docs/payments/payment-methods/netbanking.md](https://razorpay.com/docs/payments/payment-methods/netbanking.md) | Netbanking |
+| [docs/payments/payment-methods/otc.md](https://razorpay.com/docs/payments/payment-methods/otc.md) | OTC (Cash & Cheque) |
 | [docs/payments/payment-methods/pay-later.md](https://razorpay.com/docs/payments/payment-methods/pay-later.md) | Pay Later |
 | [docs/payments/payment-methods/sodexo.md](https://razorpay.com/docs/payments/payment-methods/sodexo.md) | Sodexo |
 | [docs/payments/payment-methods/tabby.md](https://razorpay.com/docs/payments/payment-methods/tabby.md) | Tabby — BNPL Payment Method for UAE Customers |
@@ -3637,6 +3671,7 @@ Pages: 5055
 | [docs/payments/payment-methods/transaction-limits.md](https://razorpay.com/docs/payments/payment-methods/transaction-limits.md) | Transaction Limits for Payment Methods |
 | [docs/payments/payment-methods/upi/cc-on-upi.md](https://razorpay.com/docs/payments/payment-methods/upi/cc-on-upi.md) | RuPay Credit Card on UPI |
 | [docs/payments/payment-methods/upi/faqs.md](https://razorpay.com/docs/payments/payment-methods/upi/faqs.md) | Frequently Asked Questions (FAQs) |
+| [docs/payments/payment-methods/upi/google-pay/half-page-experience.md](https://razorpay.com/docs/payments/payment-methods/upi/google-pay/half-page-experience.md) | Google Pay Half-Page Experience |
 | [docs/payments/payment-methods/upi/google-pay/omnichannel.md](https://razorpay.com/docs/payments/payment-methods/upi/google-pay/omnichannel.md) | Google Pay Omnichannel Checkout |
 | [docs/payments/payment-methods/upi/google-pay.md](https://razorpay.com/docs/payments/payment-methods/upi/google-pay.md) | Google Pay |
 | [docs/payments/payment-methods/upi/saved-vpa.md](https://razorpay.com/docs/payments/payment-methods/upi/saved-vpa.md) | Saved VPA |
@@ -3648,7 +3683,10 @@ Pages: 5055
 | [docs/payments/payment-methods/upi.md](https://razorpay.com/docs/payments/payment-methods/upi.md) | About UPI |
 | [docs/payments/payment-methods/wallets/amazon-pay.md](https://razorpay.com/docs/payments/payment-methods/wallets/amazon-pay.md) | Amazon Pay - Standard Checkout |
 | [docs/payments/payment-methods/wallets/bajaj-pay.md](https://razorpay.com/docs/payments/payment-methods/wallets/bajaj-pay.md) | Bajaj Pay - Standard Checkout |
+| [docs/payments/payment-methods/wallets/boost.md](https://razorpay.com/docs/payments/payment-methods/wallets/boost.md) | Boost |
+| [docs/payments/payment-methods/wallets/mcash.md](https://razorpay.com/docs/payments/payment-methods/wallets/mcash.md) | MCash |
 | [docs/payments/payment-methods/wallets/paypal.md](https://razorpay.com/docs/payments/payment-methods/wallets/paypal.md) | PayPal |
+| [docs/payments/payment-methods/wallets/touch-n-go.md](https://razorpay.com/docs/payments/payment-methods/wallets/touch-n-go.md) | Touch'n Go |
 | [docs/payments/payment-methods/wallets.md](https://razorpay.com/docs/payments/payment-methods/wallets.md) | About Wallets |
 | [docs/payments/payment-methods.md](https://razorpay.com/docs/payments/payment-methods.md) | About Payment Methods |
 | [docs/payments/payment-pages/80g-receipt.md](https://razorpay.com/docs/payments/payment-pages/80g-receipt.md) | Configure 80G-Enabled Payment Pages Receipt |
@@ -3795,6 +3833,7 @@ Pages: 5055
 | [docs/payments/subscriptions/integration-guide.md](https://razorpay.com/docs/payments/subscriptions/integration-guide.md) | Integrate With Subscriptions |
 | [docs/payments/subscriptions/manually-charge-card.md](https://razorpay.com/docs/payments/subscriptions/manually-charge-card.md) | Charge a Card Manually |
 | [docs/payments/subscriptions/notifications.md](https://razorpay.com/docs/payments/subscriptions/notifications.md) | Notifications |
+| [docs/payments/subscriptions/offers/coupon-codes.md](https://razorpay.com/docs/payments/subscriptions/offers/coupon-codes.md) | Coupon Codes on Subscription Offers |
 | [docs/payments/subscriptions/offers/create.md](https://razorpay.com/docs/payments/subscriptions/offers/create.md) | Create Subscription Offers |
 | [docs/payments/subscriptions/offers/delete.md](https://razorpay.com/docs/payments/subscriptions/offers/delete.md) | Delete an Offer Linked to a Subscription |
 | [docs/payments/subscriptions/offers/link.md](https://razorpay.com/docs/payments/subscriptions/offers/link.md) | Link an Offer to a Subscription |
@@ -3921,6 +3960,7 @@ Pages: 5055
 | [docs/payroll/multi-location-esi.md](https://razorpay.com/docs/payroll/multi-location-esi.md) | Multi-location ESI |
 | [docs/payroll/multiple-salary-structure.md](https://razorpay.com/docs/payroll/multiple-salary-structure.md) | Salary Structures |
 | [docs/payroll/one-time-payments.md](https://razorpay.com/docs/payroll/one-time-payments.md) | One-time Payments |
+| [docs/payroll/overtime-pay.md](https://razorpay.com/docs/payroll/overtime-pay.md) | Overtime Pay |
 | [docs/payroll/part-time-employees.md](https://razorpay.com/docs/payroll/part-time-employees.md) | Part Time Employees |
 | [docs/payroll/payroll-payouts.md](https://razorpay.com/docs/payroll/payroll-payouts.md) | Fund Transfer & Payroll Payouts |
 | [docs/payroll/plans.md](https://razorpay.com/docs/payroll/plans.md) | RazorpayX Payroll Plans |
@@ -4046,6 +4086,7 @@ Pages: 5055
 | [docs/sg/api/orders/fetch-payments.md](https://razorpay.com/docs/sg/api/orders/fetch-payments.md) | Fetch Payments for an Order |
 | [docs/sg/api/orders/fetch-with-id.md](https://razorpay.com/docs/sg/api/orders/fetch-with-id.md) | Fetch an Order With ID |
 | [docs/sg/api/orders/update.md](https://razorpay.com/docs/sg/api/orders/update.md) | Update an Order |
+| [docs/sg/api/orders.md](https://razorpay.com/docs/sg/api/orders.md) | Orders |
 | [docs/sg/api/payments/capture.md](https://razorpay.com/docs/sg/api/payments/capture.md) | Capture a Payment |
 | [docs/sg/api/payments/downtime/entity.md](https://razorpay.com/docs/sg/api/payments/downtime/entity.md) | Payment Downtime Entity |
 | [docs/sg/api/payments/downtime/fetch-all.md](https://razorpay.com/docs/sg/api/payments/downtime/fetch-all.md) | Fetch All Payment Downtime Details |
@@ -4182,6 +4223,12 @@ Pages: 5055
 | [docs/sg/errors/payments/payment-methods-error-parameters.md](https://razorpay.com/docs/sg/errors/payments/payment-methods-error-parameters.md) | Payment Method Error Parameters |
 | [docs/sg/errors.md](https://razorpay.com/docs/sg/errors.md) | About Errors |
 | [docs/sg/home.md](https://razorpay.com/docs/sg/home.md) | Documentation |
+| [docs/sg/mcp-server/configuration.md](https://razorpay.com/docs/sg/mcp-server/configuration.md) | Razorpay MCP Server Configuration |
+| [docs/sg/mcp-server/faqs.md](https://razorpay.com/docs/sg/mcp-server/faqs.md) | Razorpay MCP Server FAQs |
+| [docs/sg/mcp-server/local.md](https://razorpay.com/docs/sg/mcp-server/local.md) | Razorpay Local MCP Server Setup |
+| [docs/sg/mcp-server/tools-reference.md](https://razorpay.com/docs/sg/mcp-server/tools-reference.md) | Razorpay MCP Server Tools Reference |
+| [docs/sg/mcp-server/use-cases.md](https://razorpay.com/docs/sg/mcp-server/use-cases.md) | Razorpay MCP Server Use Cases |
+| [docs/sg/mcp-server.md](https://razorpay.com/docs/sg/mcp-server.md) | About Razorpay MCP Server |
 | [docs/sg/payments/customers/customer-refunds.md](https://razorpay.com/docs/sg/payments/customers/customer-refunds.md) | Customer Refunds |
 | [docs/sg/payments/customers.md](https://razorpay.com/docs/sg/payments/customers.md) | About Customers |
 | [docs/sg/payments/dashboard/account-settings/account-details.md](https://razorpay.com/docs/sg/payments/dashboard/account-settings/account-details.md) | Account Details |
@@ -4479,6 +4526,7 @@ Pages: 5055
 | [docs/us/api/orders/fetch-payments.md](https://razorpay.com/docs/us/api/orders/fetch-payments.md) | Fetch Payments for an Order |
 | [docs/us/api/orders/fetch-with-id.md](https://razorpay.com/docs/us/api/orders/fetch-with-id.md) | Fetch an Order With ID |
 | [docs/us/api/orders/update.md](https://razorpay.com/docs/us/api/orders/update.md) | Update an Order |
+| [docs/us/api/orders.md](https://razorpay.com/docs/us/api/orders.md) | Orders |
 | [docs/us/api/partners/account-onboarding/create.md](https://razorpay.com/docs/us/api/partners/account-onboarding/create.md) | Create an Account |
 | [docs/us/api/partners/account-onboarding/delete.md](https://razorpay.com/docs/us/api/partners/account-onboarding/delete.md) | Delete an Account |
 | [docs/us/api/partners/account-onboarding/entity.md](https://razorpay.com/docs/us/api/partners/account-onboarding/entity.md) | Account Entity |
@@ -4642,6 +4690,7 @@ Pages: 5055
 | [docs/us/api/refunds/fetch-specific-refund-payment.md](https://razorpay.com/docs/us/api/refunds/fetch-specific-refund-payment.md) | Fetch a Specific Refund for a Payment |
 | [docs/us/api/refunds/fetch-with-id.md](https://razorpay.com/docs/us/api/refunds/fetch-with-id.md) | Fetch Refund With ID |
 | [docs/us/api/refunds/update.md](https://razorpay.com/docs/us/api/refunds/update.md) | Update a Refund |
+| [docs/us/api/refunds.md](https://razorpay.com/docs/us/api/refunds.md) | Refunds |
 | [docs/us/api/sandbox-setup.md](https://razorpay.com/docs/us/api/sandbox-setup.md) | API Sandbox Setup |
 | [docs/us/api/settlements/entity.md](https://razorpay.com/docs/us/api/settlements/entity.md) | Settlements Entity |
 | [docs/us/api/settlements/fetch-all.md](https://razorpay.com/docs/us/api/settlements/fetch-all.md) | Fetch All Settlements |
@@ -4726,6 +4775,12 @@ Pages: 5055
 | [docs/us/errors/payments/payment-methods-error-parameters.md](https://razorpay.com/docs/us/errors/payments/payment-methods-error-parameters.md) | Payment Method Error Parameters |
 | [docs/us/errors.md](https://razorpay.com/docs/us/errors.md) | About Errors |
 | [docs/us/home.md](https://razorpay.com/docs/us/home.md) | Documentation |
+| [docs/us/mcp-server/configuration.md](https://razorpay.com/docs/us/mcp-server/configuration.md) | Razorpay MCP Server Configuration |
+| [docs/us/mcp-server/faqs.md](https://razorpay.com/docs/us/mcp-server/faqs.md) | Razorpay MCP Server FAQs |
+| [docs/us/mcp-server/local.md](https://razorpay.com/docs/us/mcp-server/local.md) | Razorpay Local MCP Server Setup |
+| [docs/us/mcp-server/tools-reference.md](https://razorpay.com/docs/us/mcp-server/tools-reference.md) | Razorpay MCP Server Tools Reference |
+| [docs/us/mcp-server/use-cases.md](https://razorpay.com/docs/us/mcp-server/use-cases.md) | Razorpay MCP Server Use Cases |
+| [docs/us/mcp-server.md](https://razorpay.com/docs/us/mcp-server.md) | About Razorpay MCP Server |
 | [docs/us/payments/business-types-kyc-documents.md](https://razorpay.com/docs/us/payments/business-types-kyc-documents.md) | KYC Documents for Business Types |
 | [docs/us/payments/customers/customer-refunds.md](https://razorpay.com/docs/us/payments/customers/customer-refunds.md) | Customer Refunds |
 | [docs/us/payments/customers.md](https://razorpay.com/docs/us/payments/customers.md) | About Customers |
