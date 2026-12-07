@@ -1,6 +1,6 @@
 # Index — Razorpay
 Source: https://razorpay.com/docs/llms.txt
-Pages: 5110
+Pages: 5168
 
 | Path | First heading |
 |---|---|
@@ -32,6 +32,7 @@ Pages: 5110
 | [docs/api/documents/fetch-content.md](https://razorpay.com/docs/api/documents/fetch-content.md) | Fetch Document Content |
 | [docs/api/documents/fetch-info.md](https://razorpay.com/docs/api/documents/fetch-info.md) | Fetch Document Information |
 | [docs/api/documents.md](https://razorpay.com/docs/api/documents.md) | Documents |
+| [docs/api/error-handling.md](https://razorpay.com/docs/api/error-handling.md) | Handle API Errors and Recover Failed Requests |
 | [docs/api/glossary.md](https://razorpay.com/docs/api/glossary.md) | Glossary |
 | [docs/api/install-cli.md](https://razorpay.com/docs/api/install-cli.md) | Install the Razorpay CLI |
 | [docs/api/orders/create.md](https://razorpay.com/docs/api/orders/create.md) | Create an Order |
@@ -285,6 +286,15 @@ Pages: 5110
 | [docs/api/payments/subscriptions.md](https://razorpay.com/docs/api/payments/subscriptions.md) | Subscriptions |
 | [docs/api/payments/update.md](https://razorpay.com/docs/api/payments/update.md) | Update a Payment |
 | [docs/api/payments.md](https://razorpay.com/docs/api/payments.md) | Payments |
+| [docs/api/pos/close-checkout.md](https://razorpay.com/docs/api/pos/close-checkout.md) | Close Checkout |
+| [docs/api/pos/create-order-checkout-code.md](https://razorpay.com/docs/api/pos/create-order-checkout-code.md) | Create an Order With Checkout Code |
+| [docs/api/pos/create-order.md](https://razorpay.com/docs/api/pos/create-order.md) | Create an Order |
+| [docs/api/pos/device-activity-entity.md](https://razorpay.com/docs/api/pos/device-activity-entity.md) | Device Activity Entity |
+| [docs/api/pos/errors.md](https://razorpay.com/docs/api/pos/errors.md) | POS API Errors |
+| [docs/api/pos/fetch-order.md](https://razorpay.com/docs/api/pos/fetch-order.md) | Fetch an Order With Payments |
+| [docs/api/pos/gateway-health.md](https://razorpay.com/docs/api/pos/gateway-health.md) | Check POS Gateway Health |
+| [docs/api/pos/initiate-checkout.md](https://razorpay.com/docs/api/pos/initiate-checkout.md) | Initiate Checkout |
+| [docs/api/pos.md](https://razorpay.com/docs/api/pos.md) | About POS APIs |
 | [docs/api/qr-codes/close.md](https://razorpay.com/docs/api/qr-codes/close.md) | Close a QR Code |
 | [docs/api/qr-codes/create.md](https://razorpay.com/docs/api/qr-codes/create.md) | Create a QR Code |
 | [docs/api/qr-codes/entity.md](https://razorpay.com/docs/api/qr-codes/entity.md) | QR Codes Entity |
@@ -3202,6 +3212,7 @@ Pages: 5110
 | [docs/payments/customers.md](https://razorpay.com/docs/payments/customers.md) | About Customers |
 | [docs/payments/dashboard/account-settings/account-details.md](https://razorpay.com/docs/payments/dashboard/account-settings/account-details.md) | Account Details |
 | [docs/payments/dashboard/account-settings/activation-details.md](https://razorpay.com/docs/payments/dashboard/account-settings/activation-details.md) | Account Activation Details |
+| [docs/payments/dashboard/account-settings/api-key-ip-whitelist.md](https://razorpay.com/docs/payments/dashboard/account-settings/api-key-ip-whitelist.md) | Manage IP Whitelist for API Keys |
 | [docs/payments/dashboard/account-settings/api-key-secrets.md](https://razorpay.com/docs/payments/dashboard/account-settings/api-key-secrets.md) | Manage API Key Secrets |
 | [docs/payments/dashboard/account-settings/api-keys.md](https://razorpay.com/docs/payments/dashboard/account-settings/api-keys.md) | API Keys |
 | [docs/payments/dashboard/account-settings/balances.md](https://razorpay.com/docs/payments/dashboard/account-settings/balances.md) | Balances |
@@ -3250,12 +3261,48 @@ Pages: 5110
 | [docs/payments/disputes/international-chargebacks.md](https://razorpay.com/docs/payments/disputes/international-chargebacks.md) | International Chargebacks |
 | [docs/payments/disputes/submit-evidence.md](https://razorpay.com/docs/payments/disputes/submit-evidence.md) | Submit Evidence |
 | [docs/payments/disputes/subscribe-to-webhooks.md](https://razorpay.com/docs/payments/disputes/subscribe-to-webhooks.md) | Subscribe to Webhooks |
+| [docs/payments/disputes/test-integration.md](https://razorpay.com/docs/payments/disputes/test-integration.md) | Disputes: How to Test Your Integration |
 | [docs/payments/disputes.md](https://razorpay.com/docs/payments/disputes.md) | About Disputes |
 | [docs/payments/ecommerce-plugins/razorpay-direct-credit-card/troubleshooting-faqs.md](https://razorpay.com/docs/payments/ecommerce-plugins/razorpay-direct-credit-card/troubleshooting-faqs.md) | Troubleshooting & FAQs |
 | [docs/payments/ecommerce-plugins/razorpay-direct-credit-card.md](https://razorpay.com/docs/payments/ecommerce-plugins/razorpay-direct-credit-card.md) | Integration Steps |
 | [docs/payments/ecommerce-plugins/shopify-appmaker.md](https://razorpay.com/docs/payments/ecommerce-plugins/shopify-appmaker.md) | Integration Steps |
 | [docs/payments/faqs.md](https://razorpay.com/docs/payments/faqs.md) | Frequently Asked Questions (FAQs) |
 | [docs/payments/glossary.md](https://razorpay.com/docs/payments/glossary.md) | Glossary |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/aml.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/aml.md) | AML Integration Guide |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/build-integration/lrs.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/build-integration/lrs.md) | Build Integration |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/build-integration/saas.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/build-integration/saas.md) | Build Integration |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/business-onboarding.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/business-onboarding.md) | Onboarding Documents for Razorpay Import Flow |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/faqs.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/faqs.md) | Frequently Asked Questions |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/go-live-checklist.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/go-live-checklist.md) | 3. Go-live Checklist |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/invoice-collection.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/invoice-collection.md) | Invoice Collection |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/create.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/create.md) | Create Offers |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/faqs.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/faqs.md) | Frequently Asked Questions (FAQs) |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/low-cost-emi/create.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/low-cost-emi/create.md) | Create Low Cost EMI Offers |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/low-cost-emi/faqs.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/low-cost-emi/faqs.md) | Frequently Asked Questions (FAQs) |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/low-cost-emi/standard-integration.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/low-cost-emi/standard-integration.md) | Integrate Low Cost EMI Offers with Standard Checkout |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/low-cost-emi/tutorial.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/low-cost-emi/tutorial.md) | Tutorial - How to Create Low Cost EMI Offers |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/low-cost-emi.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/low-cost-emi.md) | About Low Cost EMI Offers |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/no-cost-emi/create.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/no-cost-emi/create.md) | Create No Cost EMI Offers |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/no-cost-emi/faqs.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/no-cost-emi/faqs.md) | Frequently Asked Questions (FAQs) |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/no-cost-emi/standard-integration.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/no-cost-emi/standard-integration.md) | Integrate No Cost EMI Offers with Standard Checkout |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/no-cost-emi/tutorial.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/no-cost-emi/tutorial.md) | Tutorial - How to Create No Cost EMI Offers |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/no-cost-emi.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/no-cost-emi.md) | About No Cost EMI Offers |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/standard-integration.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/standard-integration.md) | Integrate Offers with Standard Checkout |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/tutorial.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers/tutorial.md) | Tutorial - How to Create Offers |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/offers.md) | About Offers |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/cards/authorization-transaction.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/cards/authorization-transaction.md) | 1. Create the Authorisation Transaction |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/cards/subsequent-payments.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/cards/subsequent-payments.md) | 3. Create Subsequent Payments |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/cards/tokens.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/cards/tokens.md) | 2. Fetch and Manage Tokens |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi/authorization-transaction.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi/authorization-transaction.md) | 1. Create the Authorisation Transaction |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi/subsequent-payments.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi/subsequent-payments.md) | 3. Create Subsequent Payments |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi/tokens.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi/tokens.md) | 2. Fetch and Manage Tokens |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi-tpv/authorization-transaction.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi-tpv/authorization-transaction.md) | 1. Create the Authorisation Transaction |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi-tpv/subsequent-payments.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi-tpv/subsequent-payments.md) | 3. Create Subsequent Payments |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi-tpv/tokens.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi-tpv/tokens.md) | 2. Fetch and Manage Tokens |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/webhooks.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/webhooks.md) | Webhooks |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments.md) | Import Flow Recurring Payments API |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/test-integration.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/test-integration.md) | 2. Test Integration |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration.md) | Collect Payments from India as a Non Indian Business (PACB Import) |
 | [docs/payments/international-payments/accept-international-payments-from-indian-customers.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers.md) | Accept International Payments From Indian Customers |
 | [docs/payments/international-payments/accept-payments-from-international-customers.md](https://razorpay.com/docs/payments/international-payments/accept-payments-from-international-customers.md) | Accept Payments from International Customers |
 | [docs/payments/international-payments/address-verification-system.md](https://razorpay.com/docs/payments/international-payments/address-verification-system.md) | Address Verification System |
@@ -3308,6 +3355,7 @@ Pages: 5110
 | [docs/payments/magic-checkout/capacitor-integration.md](https://razorpay.com/docs/payments/magic-checkout/capacitor-integration.md) | Integrate Magic Checkout on Capacitor App |
 | [docs/payments/magic-checkout/customisations-extensions.md](https://razorpay.com/docs/payments/magic-checkout/customisations-extensions.md) | Customisations and Extensions |
 | [docs/payments/magic-checkout/delete-saved-address.md](https://razorpay.com/docs/payments/magic-checkout/delete-saved-address.md) | Delete a Saved Address on Magic Checkout |
+| [docs/payments/magic-checkout/experiments.md](https://razorpay.com/docs/payments/magic-checkout/experiments.md) | Experiments |
 | [docs/payments/magic-checkout/features/quickbuy.md](https://razorpay.com/docs/payments/magic-checkout/features/quickbuy.md) | QuickBuy |
 | [docs/payments/magic-checkout/features.md](https://razorpay.com/docs/payments/magic-checkout/features.md) | Features |
 | [docs/payments/magic-checkout/flutter-integration.md](https://razorpay.com/docs/payments/magic-checkout/flutter-integration.md) | Integrate Magic Checkout on Flutter App |
@@ -3331,6 +3379,7 @@ Pages: 5110
 | [docs/payments/magic-checkout/rto-reduction/logistics-partners/shiprocket.md](https://razorpay.com/docs/payments/magic-checkout/rto-reduction/logistics-partners/shiprocket.md) | Integrate Magic Checkout with Shiprocket |
 | [docs/payments/magic-checkout/rto-reduction/logistics-partners/unicommerce.md](https://razorpay.com/docs/payments/magic-checkout/rto-reduction/logistics-partners/unicommerce.md) | Integrate Magic Checkout with Unicommerce |
 | [docs/payments/magic-checkout/rto-reduction/logistics-partners.md](https://razorpay.com/docs/payments/magic-checkout/rto-reduction/logistics-partners.md) | About Logistics Partners Integration |
+| [docs/payments/magic-checkout/segments.md](https://razorpay.com/docs/payments/magic-checkout/segments.md) | Segments |
 | [docs/payments/magic-checkout/shopify/additional-fees.md](https://razorpay.com/docs/payments/magic-checkout/shopify/additional-fees.md) | Additional Fees - Shopify Magic Checkout |
 | [docs/payments/magic-checkout/shopify/custom/android-integration.md](https://razorpay.com/docs/payments/magic-checkout/shopify/custom/android-integration.md) | Integrate Magic Checkout on Android App - Shopify |
 | [docs/payments/magic-checkout/shopify/custom/capacitor-integration.md](https://razorpay.com/docs/payments/magic-checkout/shopify/custom/capacitor-integration.md) | Integrate Magic Checkout on Capacitor App - Shopify |
@@ -3345,6 +3394,7 @@ Pages: 5110
 | [docs/payments/magic-checkout/shopify.md](https://razorpay.com/docs/payments/magic-checkout/shopify.md) | Set Up Magic Checkout on Your Shopify Store |
 | [docs/payments/magic-checkout/side-cart.md](https://razorpay.com/docs/payments/magic-checkout/side-cart.md) | Magic Cart Setup | Razorpay Magic Checkout |
 | [docs/payments/magic-checkout/troubleshooting-faqs.md](https://razorpay.com/docs/payments/magic-checkout/troubleshooting-faqs.md) | Troubleshooting & FAQs |
+| [docs/payments/magic-checkout/upload-addresses.md](https://razorpay.com/docs/payments/magic-checkout/upload-addresses.md) | Upload Addresses |
 | [docs/payments/magic-checkout/use-cases.md](https://razorpay.com/docs/payments/magic-checkout/use-cases.md) | Magic Checkout Use Cases |
 | [docs/payments/magic-checkout/web/analytics-event-reference.md](https://razorpay.com/docs/payments/magic-checkout/web/analytics-event-reference.md) | Magic Checkout Analytics Event Reference |
 | [docs/payments/magic-checkout/web/analytics-integration.md](https://razorpay.com/docs/payments/magic-checkout/web/analytics-integration.md) | Magic Checkout Analytics Integration |
@@ -3577,6 +3627,7 @@ Pages: 5110
 | [docs/payments/payment-gateway/ios-integration/standard/payment-methods/turbo-upi.md](https://razorpay.com/docs/payments/payment-gateway/ios-integration/standard/payment-methods/turbo-upi.md) | Integrate with Turbo UPI |
 | [docs/payments/payment-gateway/ios-integration/standard/troubleshooting-faqs.md](https://razorpay.com/docs/payments/payment-gateway/ios-integration/standard/troubleshooting-faqs.md) | Troubleshooting & FAQs |
 | [docs/payments/payment-gateway/ios-integration/standard.md](https://razorpay.com/docs/payments/payment-gateway/ios-integration/standard.md) | iOS Standard Checkout Prerequisites |
+| [docs/payments/payment-gateway/payment-status-recovery.md](https://razorpay.com/docs/payments/payment-gateway/payment-status-recovery.md) | Recover Payment Status After a Timeout or Missed Callback |
 | [docs/payments/payment-gateway/quick-integration/integration-steps.md](https://razorpay.com/docs/payments/payment-gateway/quick-integration/integration-steps.md) | Integration Steps |
 | [docs/payments/payment-gateway/quick-integration/troubleshooting-faqs.md](https://razorpay.com/docs/payments/payment-gateway/quick-integration/troubleshooting-faqs.md) | Troubleshooting & FAQs |
 | [docs/payments/payment-gateway/quick-integration.md](https://razorpay.com/docs/payments/payment-gateway/quick-integration.md) | Quick Integration Prerequisites |
@@ -3801,6 +3852,7 @@ Pages: 5110
 | [docs/payments/settlements/dashboard.md](https://razorpay.com/docs/payments/settlements/dashboard.md) | Settlements - Dashboard Actions |
 | [docs/payments/settlements/faqs.md](https://razorpay.com/docs/payments/settlements/faqs.md) | Frequently Asked Questions (FAQs) |
 | [docs/payments/settlements/instant.md](https://razorpay.com/docs/payments/settlements/instant.md) | Instant Settlements |
+| [docs/payments/settlements/reconciliation.md](https://razorpay.com/docs/payments/settlements/reconciliation.md) | Reconcile Orders, Payments, Refunds and Settlements |
 | [docs/payments/settlements/reserves.md](https://razorpay.com/docs/payments/settlements/reserves.md) | Reserves on International Payments |
 | [docs/payments/settlements.md](https://razorpay.com/docs/payments/settlements.md) | About Settlements |
 | [docs/payments/smart-collect/apis.md](https://razorpay.com/docs/payments/smart-collect/apis.md) | Smart Collect APIs |
@@ -3986,6 +4038,12 @@ Pages: 5110
 | [docs/payroll.md](https://razorpay.com/docs/payroll.md) | Payroll |
 | [docs/pos/android-smart-mini-pos.md](https://razorpay.com/docs/pos/android-smart-mini-pos.md) | Android Smart Mini POS Devices |
 | [docs/pos/android-smart-pos.md](https://razorpay.com/docs/pos/android-smart-pos.md) | Android Smart POS Devices |
+| [docs/pos/billing-integration/install-pos-gateway.md](https://razorpay.com/docs/pos/billing-integration/install-pos-gateway.md) | Install the POS Gateway |
+| [docs/pos/billing-integration/integrate.md](https://razorpay.com/docs/pos/billing-integration/integrate.md) | Integrate the POS APIs |
+| [docs/pos/billing-integration/set-up-device.md](https://razorpay.com/docs/pos/billing-integration/set-up-device.md) | Set Up the POS Device |
+| [docs/pos/billing-integration/test.md](https://razorpay.com/docs/pos/billing-integration/test.md) | Test the Integration |
+| [docs/pos/billing-integration/troubleshoot.md](https://razorpay.com/docs/pos/billing-integration/troubleshoot.md) | Troubleshoot the Integration |
+| [docs/pos/billing-integration.md](https://razorpay.com/docs/pos/billing-integration.md) | About Billing System Integration |
 | [docs/pos/billme/appendix.md](https://razorpay.com/docs/pos/billme/appendix.md) | Appendix |
 | [docs/pos/billme/bbps.md](https://razorpay.com/docs/pos/billme/bbps.md) | About BBPS Integration |
 | [docs/pos/billme/dashboard/bills.md](https://razorpay.com/docs/pos/billme/dashboard/bills.md) | Bills |
