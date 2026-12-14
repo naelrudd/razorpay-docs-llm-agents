@@ -1,6 +1,6 @@
 # Index — Razorpay
 Source: https://razorpay.com/docs/llms.txt
-Pages: 5168
+Pages: 5207
 
 | Path | First heading |
 |---|---|
@@ -3301,6 +3301,7 @@ Pages: 5168
 | [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi-tpv/tokens.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/upi-tpv/tokens.md) | 2. Fetch and Manage Tokens |
 | [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/webhooks.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments/webhooks.md) | Webhooks |
 | [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/recurring-payments.md) | Import Flow Recurring Payments API |
+| [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/tax-solutions.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/tax-solutions.md) | Tax Solutions for Standard Checkout |
 | [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/test-integration.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration/test-integration.md) | 2. Test Integration |
 | [docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers/standard-integration.md) | Collect Payments from India as a Non Indian Business (PACB Import) |
 | [docs/payments/international-payments/accept-international-payments-from-indian-customers.md](https://razorpay.com/docs/payments/international-payments/accept-international-payments-from-indian-customers.md) | Accept International Payments From Indian Customers |
@@ -3716,6 +3717,7 @@ Pages: 5168
 | [docs/payments/payment-methods/netbanking.md](https://razorpay.com/docs/payments/payment-methods/netbanking.md) | Netbanking |
 | [docs/payments/payment-methods/otc.md](https://razorpay.com/docs/payments/payment-methods/otc.md) | OTC (Cash & Cheque) |
 | [docs/payments/payment-methods/pay-later.md](https://razorpay.com/docs/payments/payment-methods/pay-later.md) | Pay Later |
+| [docs/payments/payment-methods/pix.md](https://razorpay.com/docs/payments/payment-methods/pix.md) | Pix — Instant Bank Payments for Brazilian Customers |
 | [docs/payments/payment-methods/sodexo.md](https://razorpay.com/docs/payments/payment-methods/sodexo.md) | Sodexo |
 | [docs/payments/payment-methods/tabby.md](https://razorpay.com/docs/payments/payment-methods/tabby.md) | Tabby — BNPL Payment Method for UAE Customers |
 | [docs/payments/payment-methods/transaction-limits/upi.md](https://razorpay.com/docs/payments/payment-methods/transaction-limits/upi.md) | UPI Transaction Limits |
@@ -3789,6 +3791,36 @@ Pages: 5168
 | [docs/payments/qr-codes/view-reports.md](https://razorpay.com/docs/payments/qr-codes/view-reports.md) | View Reports |
 | [docs/payments/qr-codes.md](https://razorpay.com/docs/payments/qr-codes.md) | About QR Codes |
 | [docs/payments/quickstart.md](https://razorpay.com/docs/payments/quickstart.md) | Quickstart Guide |
+| [docs/payments/recurring-payments/autopay-interoperability.md](https://razorpay.com/docs/payments/recurring-payments/autopay-interoperability.md) | UPI Autopay Interoperability |
+| [docs/payments/recurring-payments/batch-operations.md](https://razorpay.com/docs/payments/recurring-payments/batch-operations.md) | Batch Operations |
+| [docs/payments/recurring-payments/cards/apis.md](https://razorpay.com/docs/payments/recurring-payments/cards/apis.md) | Recurring Payments APIs for Cards |
+| [docs/payments/recurring-payments/cards/faqs.md](https://razorpay.com/docs/payments/recurring-payments/cards/faqs.md) | Frequently Asked Questions (FAQs) |
+| [docs/payments/recurring-payments/cards/integrate.md](https://razorpay.com/docs/payments/recurring-payments/cards/integrate.md) | Integrate Recurring Payments Using Cards |
+| [docs/payments/recurring-payments/cards/supported-banks.md](https://razorpay.com/docs/payments/recurring-payments/cards/supported-banks.md) | Supported Banks and Apps |
+| [docs/payments/recurring-payments/cards/test-cards.md](https://razorpay.com/docs/payments/recurring-payments/cards/test-cards.md) | Test Cards for Indian Recurring Payments - Card |
+| [docs/payments/recurring-payments/create.md](https://razorpay.com/docs/payments/recurring-payments/create.md) | Create a Recurring Payment |
+| [docs/payments/recurring-payments/emandate/apis.md](https://razorpay.com/docs/payments/recurring-payments/emandate/apis.md) | Recurring Payments APIs for Emandate |
+| [docs/payments/recurring-payments/emandate/charge-customer-during-registration.md](https://razorpay.com/docs/payments/recurring-payments/emandate/charge-customer-during-registration.md) | Charge Customers During Registration - Use Cases and Payment Methods |
+| [docs/payments/recurring-payments/emandate/faqs.md](https://razorpay.com/docs/payments/recurring-payments/emandate/faqs.md) | Frequently Asked Questions (FAQs) |
+| [docs/payments/recurring-payments/emandate/integrate.md](https://razorpay.com/docs/payments/recurring-payments/emandate/integrate.md) | Integrate Recurring Payments Using Emandate |
+| [docs/payments/recurring-payments/emandate/supported-banks.md](https://razorpay.com/docs/payments/recurring-payments/emandate/supported-banks.md) | Supported Banks |
+| [docs/payments/recurring-payments/errors.md](https://razorpay.com/docs/payments/recurring-payments/errors.md) | Errors |
+| [docs/payments/recurring-payments/overview/integrate.md](https://razorpay.com/docs/payments/recurring-payments/overview/integrate.md) | How Recurring Payments Work |
+| [docs/payments/recurring-payments/overview.md](https://razorpay.com/docs/payments/recurring-payments/overview.md) | Recurring Payments |
+| [docs/payments/recurring-payments/paper-nach/apis.md](https://razorpay.com/docs/payments/recurring-payments/paper-nach/apis.md) | Recurring Payments APIs for Paper NACH |
+| [docs/payments/recurring-payments/paper-nach/faqs.md](https://razorpay.com/docs/payments/recurring-payments/paper-nach/faqs.md) | Frequently Asked Questions (FAQs) |
+| [docs/payments/recurring-payments/paper-nach/integrate.md](https://razorpay.com/docs/payments/recurring-payments/paper-nach/integrate.md) | Integrate Recurring Payments Using Paper NACH |
+| [docs/payments/recurring-payments/subscribe-to-webhooks.md](https://razorpay.com/docs/payments/recurring-payments/subscribe-to-webhooks.md) | Webhooks |
+| [docs/payments/recurring-payments/upi/apis.md](https://razorpay.com/docs/payments/recurring-payments/upi/apis.md) | Recurring Payments APIs for UPI |
+| [docs/payments/recurring-payments/upi/faqs.md](https://razorpay.com/docs/payments/recurring-payments/upi/faqs.md) | Frequently Asked Questions (FAQs) |
+| [docs/payments/recurring-payments/upi/integrate.md](https://razorpay.com/docs/payments/recurring-payments/upi/integrate.md) | Integrate Recurring Payments Using UPI |
+| [docs/payments/recurring-payments/upi/qr-codes.md](https://razorpay.com/docs/payments/recurring-payments/upi/qr-codes.md) | QR Codes for Recurring Payments |
+| [docs/payments/recurring-payments/upi/supported-banks.md](https://razorpay.com/docs/payments/recurring-payments/upi/supported-banks.md) | Supported Banks and Apps |
+| [docs/payments/recurring-payments/upi/test-mode.md](https://razorpay.com/docs/payments/recurring-payments/upi/test-mode.md) | Test UPI Autopay |
+| [docs/payments/recurring-payments/upi-reserve-pay.md](https://razorpay.com/docs/payments/recurring-payments/upi-reserve-pay.md) | UPI Reserve Pay |
+| [docs/payments/recurring-payments/upi.md](https://razorpay.com/docs/payments/recurring-payments/upi.md) | About UPI Autopay |
+| [docs/payments/recurring-payments/upload-paper-nach-form.md](https://razorpay.com/docs/payments/recurring-payments/upload-paper-nach-form.md) | Paper NACH Form |
+| [docs/payments/recurring-payments.md](https://razorpay.com/docs/payments/recurring-payments.md) | Recurring Payments |
 | [docs/payments/refunds/apis.md](https://razorpay.com/docs/payments/refunds/apis.md) | Refunds APIs |
 | [docs/payments/refunds/auto-refunds.md](https://razorpay.com/docs/payments/refunds/auto-refunds.md) | Auto-Refunds |
 | [docs/payments/refunds/batch.md](https://razorpay.com/docs/payments/refunds/batch.md) | Batch Refunds |
@@ -4036,6 +4068,13 @@ Pages: 5168
 | [docs/payroll/video-tutorials.md](https://razorpay.com/docs/payroll/video-tutorials.md) | Video Tutorials |
 | [docs/payroll/voluntary-provident-fund.md](https://razorpay.com/docs/payroll/voluntary-provident-fund.md) | Voluntary Provident Fund (VPF) |
 | [docs/payroll.md](https://razorpay.com/docs/payroll.md) | Payroll |
+| [docs/pos/android-sdk/accept-payments.md](https://razorpay.com/docs/pos/android-sdk/accept-payments.md) | Accept Payments |
+| [docs/pos/android-sdk/error-codes.md](https://razorpay.com/docs/pos/android-sdk/error-codes.md) | Error Codes |
+| [docs/pos/android-sdk/go-live.md](https://razorpay.com/docs/pos/android-sdk/go-live.md) | Go Live |
+| [docs/pos/android-sdk/other-operations.md](https://razorpay.com/docs/pos/android-sdk/other-operations.md) | Other Operations |
+| [docs/pos/android-sdk/payment-result.md](https://razorpay.com/docs/pos/android-sdk/payment-result.md) | Handle the Payment Result |
+| [docs/pos/android-sdk/set-up.md](https://razorpay.com/docs/pos/android-sdk/set-up.md) | Set Up the POS Android SDK |
+| [docs/pos/android-sdk.md](https://razorpay.com/docs/pos/android-sdk.md) | About POS Android SDK |
 | [docs/pos/android-smart-mini-pos.md](https://razorpay.com/docs/pos/android-smart-mini-pos.md) | Android Smart Mini POS Devices |
 | [docs/pos/android-smart-pos.md](https://razorpay.com/docs/pos/android-smart-pos.md) | Android Smart POS Devices |
 | [docs/pos/billing-integration/install-pos-gateway.md](https://razorpay.com/docs/pos/billing-integration/install-pos-gateway.md) | Install the POS Gateway |

@@ -1,6 +1,6 @@
 # Razorpay
 
-- [India (1435 pages)](https://razorpay.com/docs/_llms/india.txt): Home, Payments, Engage, POS, Banking Plus, Payroll, Partners, API Reference, Developer Tools.
+- [India (1474 pages)](https://razorpay.com/docs/_llms/india.txt): Home, Payments, Engage, POS, Banking Plus, Payroll, Partners, API Reference, Developer Tools.
 - [Singapore (427 pages)](https://razorpay.com/docs/_llms/singapore.txt): Home, Payments, API Reference, Developer Tools.
 - [United States (278 pages)](https://razorpay.com/docs/_llms/united-states.txt): Home, Payments, API Reference, Developer Tools.
 - [Malaysia (473 pages)](https://razorpay.com/docs/_llms/malaysia.txt): Home, Payments, API Reference, Developer Tools.
@@ -9,12 +9,11 @@
 
 ## Indexes
 
-- [India (1435 pages)](https://razorpay.com/docs/_llms/india.txt): Home, Payments, Engage, POS, Banking Plus, Payroll, Partners, API Reference, Developer Tools.
-- [India / Payments (731 pages)](https://razorpay.com/docs/_llms/india/payments.txt): Solutions by Industry, Sign Up, Dashboard, Customers, Orders, Payments, International Payments, Payment Methods, Settlements, Refunds, Disputes, Payment Gateway, Ecommerce Plugins, Widgets, Magic Checkout, Razorpay - Payments on WhatsApp, Payment Links, Payment Button, Payment Pages, Webstore, Invoices, QR Codes, Offers, EMI², Subscriptions, Smart Collect, Optimizer, Route, Razorpay Reviews, Third-Party Validation, Payments Mobile App.
-- [India / Payments / Payment Methods (62 pages)](https://razorpay.com/docs/_llms/india/payments/payment-methods.txt): Apple Pay, Cards, EMI, Instalments, MOTO, UPI, Wallets, Transaction Limits.
-- [India / Payments / Payment Gateway (113 pages)](https://razorpay.com/docs/_llms/india/payments/payment-gateway.txt): Features, Web Integration, Android Integration, iOS Integration, React Native, Cordova & Ionic, Flutter Plugin, Capacitor Integration, Quick Integration, Server Integration, PACB Import - Web Standard Integration.
-- [India / Payments / Ecommerce Plugins (54 pages)](https://razorpay.com/docs/_llms/india/payments/ecommerce-plugins.txt): Payment Gateway, Others.
-- [India / Payments / Magic Checkout (48 pages)](https://razorpay.com/docs/_llms/india/payments/magic-checkout.txt): Features, Web, Mobile SDKs, Ecommerce Plugins, Login With Razorpay (SSO), RTO Reduction, Order Settings, Analytics.
+- [India (1474 pages)](https://razorpay.com/docs/_llms/india.txt): Home, Payments, Engage, POS, Banking Plus, Payroll, Partners, API Reference, Developer Tools.
+- [India / Payments (763 pages)](https://razorpay.com/docs/_llms/india/payments.txt): Solutions by Industry, Sign Up, Dashboard, Customers, Orders, Payments, International Payments, Payment Methods, Settlements, Refunds, Disputes, Payment Gateway, Widgets, Magic Checkout, Razorpay - Payments on WhatsApp, Payment Links, Payment Button, Payment Pages, Webstore, Invoices, QR Codes, Offers, EMI², Subscriptions, Recurring Payments, Smart Collect, Optimizer, Route, Razorpay Reviews, Third-Party Validation, Payments Mobile App.
+- [India / Payments / Payment Methods (64 pages)](https://razorpay.com/docs/_llms/india/payments/payment-methods.txt): Apple Pay, Cards, EMI, Instalments, MOTO, UPI, Wallets, Transaction Limits.
+- [India / Payments / Payment Gateway (168 pages)](https://razorpay.com/docs/_llms/india/payments/payment-gateway.txt): Features, Web Integration, Android Integration, iOS Integration, React Native, Cordova & Ionic, Flutter Plugin, Capacitor Integration, Quick Integration, Server Integration, PACB Import - Web Standard Integration, Ecommerce Plugins.
+- [India / Payments / Magic Checkout (51 pages)](https://razorpay.com/docs/_llms/india/payments/magic-checkout.txt): Features, Web, Mobile SDKs, Ecommerce Plugins, Login With Razorpay (SSO), RTO Reduction, Order Settings, Analytics.
 - [India / Banking Plus (131 pages)](https://razorpay.com/docs/_llms/india/banking-plus.txt): Solutions by Industry, Account Types, Dashboard, Account Statement, Contacts, Fund Accounts, Payouts, Vendor Payments, Tax Payments, Accounting, Payout Links, Capital, APIs and Webhooks.
 - [India / API Reference (312 pages)](https://razorpay.com/docs/_llms/india/api-reference.txt): Introduction, Payments, Bills, POS, Partners, Payout APIs.
 - [Singapore (427 pages)](https://razorpay.com/docs/_llms/singapore.txt): Home, Payments, API Reference, Developer Tools.
